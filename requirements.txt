@@ -1,0 +1,7 @@
+fastapi[standard]
+uvicorn
+streamlit
+scikit-learn
+pydantic
+numpy
+requests
